@@ -1,12 +1,15 @@
 # GA36-MB Hardware Variants
 
 ## The numbers, Mason. What do they mean?
-It seems like the different hardware revisions on motherboards (v1.0, v1.1, v1.2) don't actually mean anything at all.
-People have reported the same board-revisions-numbers that have different script.bins and even different SoCs, or different board-revision-numbers with the same script.bin files.
+Each GA36-MB unit has a different board revision number printed on it. So far we've only seen v1.0, v1.1 and v1.2. There does not appear to be any physical difference between boards with different numbers on it.
 
-The result is that a firmware that runs on one revision may not work on another. A v1.2 dump will only work on a subset of v1.2s, and may also work on some v1.0s and v1.1s
+I have discovered, through intrepid engineering and an incredible response from the community, that the numbers don't actually mean anything at all.
 
-This indicates to me that the numbers printed on the boards are meaningless.
+The script.bin files inside the stock SD card explicitly define the hardware on the board. If two units have the same script.bin, then they are, for all intents and purposes, the exact same hardware. I have found that the board revision numbers have no correlation at all to the contents of script.bin files. Two `v1.1` units can have different script.bin files. Two `v1.2` units may even have different SoCs. A v1.1 and a v1.2 may have the exact same script.bin file. There's just no correlation at all that I've been able to discern.
+
+The result is that a firmware that runs on one revision may not work on another. A v1.2 dump will only work on a subset of v1.2s, and may also work on some v1.0s and v1.1s.
+
+[side note: This also means that the stock firmware backups on the handhelds wiki are is not an exhaustive list, and there are sd card backups out there that still need to be collected and uploaded somewhere.]
 
 ## Variants
 Instead, I think it makes more sense to identify hardware by the contents of the script.bin. The goodluckOS Firmware Builder does this by extracting the script.bin from a firmware image and hashing it. This gives us a reliable, deterministic way to identify hardware variants.
