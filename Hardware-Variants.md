@@ -1,6 +1,6 @@
 # GA36-MB Hardware Variants
 
-## What do the numbers on the board mean?
+## The numbers, Mason. What do they mean?
 It seems like the different hardware revisions on motherboards (v1.0, v1.1, v1.2) don't actually mean anything at all.
 People have reported the same board-revisions-numbers that have different script.bins and even different SoCs, or different board-revision-numbers with the same script.bin files.
 
